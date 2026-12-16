@@ -1,0 +1,7 @@
+pull_request_rules:
+- actions:
+    close:
+      message: WTF?
+  conditions:
+  - base=20261216111800/test_close/main
+  name: close
