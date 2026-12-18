@@ -1,0 +1,10 @@
+pull_request_rules:
+- actions:
+    label:
+      add:
+      - mergeable
+  conditions:
+  - base=20261218161907/test_label_waits_for_the_conflict_answer_after_a_base_push/main
+  - label=go
+  - -conflict
+  name: mergeable
